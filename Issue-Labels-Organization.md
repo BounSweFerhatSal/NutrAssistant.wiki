@@ -40,6 +40,23 @@ Documentation Group :
 | documentation-srs 	|  Requirement specification doc	|
 | documentation-design 	|  A Design doc / A Diagram	|
 | documentation-test 	|  A test scenario / A User story	|
+| documentation-test 	|  A test scenario / A User story	|
+| documentation-api 	| A Descriptive doc about an api 	|
+
+
+
+***
+Instructor Group : 
+
+|Name  	|Desc  	|
+|---	|---	|
+| instructor-announcement 	| An announcement from instructor	|
+| instructor-hw-assignment 	| A new homework assignment by instructor	|
+| instructor-reminder	|  A reminder for a deadline from instructor	|
+
+
+
+
 
 
 
