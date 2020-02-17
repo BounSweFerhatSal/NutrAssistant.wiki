@@ -54,6 +54,29 @@ Instructor Group :
 | instructor-hw-assignment 	| A new homework assignment by instructor	|
 | instructor-reminder	|  A reminder for a deadline from instructor	|
 
+***
+Layer Group : 
+
+|Name  	|Desc  	|
+|---	|---	|
+| layer-front-end	|   related to front-end , :)	|
+| layer-back-end	|  	|
+| layer-db	|   	|
+| layer-mobile 	|   	|
+ 
+***
+New Group : 
+
+|Name  	|Desc  	|
+|---	|---	|
+| new-requirement-spec	|   A new requirement specification	|
+| new-design-demand	|  A new design ( UML diagram etc ) demand	|
+| new-component-demand	|   A whole new component/module request ( major effort needed)	|
+| new-feature-demand	|   New feature ( minor effort needed) request	|
+| new-test-demand 	|   A new test process ( scenerio and/or implementation) demand	|
+| new-deploy-demand	|  A new deployment to production demand	|
+| new-test-deploy-demand 	|   A new deployment to test server demand|
+ 
 
 
 
