@@ -14,6 +14,7 @@ My first assignment or in other words my 'first homework' is described below :
 * To create a research document about 'git as a version management system.' and 'Wikidata' 
 
 So I provided a detailed explanation of how I organized the 'labels' [**here**](https://github.com/BounSweFerhatSal/swe573/wiki/Issue-Labels-Organization).
+
 My research about gits itself is here and wikidata research is [**here**](https://github.com/BounSweFerhatSal/swe573/wiki/Git-as-a-version-management-system).
 
 
