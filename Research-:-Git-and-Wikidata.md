@@ -40,7 +40,7 @@ The data on Wikipedia can be queried by anyone by using **SPARQL** which is_ "an
 or titles of articles about Ukrainian villages on Romanian Wikipedia : 
 
 `#Show titles of articles about Ukrainian villages on Romanian Wikipedia, plus English and Ukrainian labels in Wikidata items`
-`#added in 2017-05`
+
 `SELECT DISTINCT ?item ?LabelEN ?LabelUK ?page_titleRO WHERE {`
   `?item wdt:P31 wd:Q532 .  `
   `?item wdt:P17 wd:Q212 .`
