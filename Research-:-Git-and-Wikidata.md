@@ -29,24 +29,24 @@ Each item has some **"statements"** associated with it. Each statement has a **"
 
 The data on Wikipedia can be queried by anyone by using **SPARQL** which is_ "an RDF query language—that is, a semantic query language for databases—able to retrieve and manipulate data stored in Resource Description Framework format"_. For example, you can use the following query for getting "cats" : 
 
-_ #Cats_
-_SELECT ?item ?itemLabel _
-_WHERE _
-_{_
-  _?item wdt:P31 wd:Q146._
-  _SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }_
-_}_
+`#Cats`
+`SELECT ?item ?itemLabel `
+`WHERE `
+`{`
+  `?item wdt:P31 wd:Q146.`
+  `SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }`
+`}`
 
 or titles of articles about Ukrainian villages on Romanian Wikipedia : 
 
-_#Titles of articles about Ukrainian villages on Romanian Wikipedia_
-_#Show titles of articles about Ukrainian villages on Romanian Wikipedia, plus English and Ukrainian labels in Wikidata items_
-_#added in 2017-05_
-_SELECT DISTINCT ?item ?LabelEN ?LabelUK ?page_titleRO WHERE {_
-  _?item wdt:P31 wd:Q532 .  _
-  _?item wdt:P17 wd:Q212 ._
-  _?article schema:about ?item ; schema:isPartOf <https://ro.wikipedia.org/> ;  schema:name ?page_titleRO ._
-  _?item rdfs:label ?LabelEN filter (lang(?LabelEN) = "en") ._
-  _?item rdfs:label ?LabelUK filter (lang(?LabelUK) = "uk") ._
-_}_
-_LIMIT 300_
+`#Titles of articles about Ukrainian villages on Romanian Wikipedia`
+`#Show titles of articles about Ukrainian villages on Romanian Wikipedia, plus English and Ukrainian labels in Wikidata items`
+`#added in 2017-05`
+`SELECT DISTINCT ?item ?LabelEN ?LabelUK ?page_titleRO WHERE {`
+  `?item wdt:P31 wd:Q532 .  `
+  `?item wdt:P17 wd:Q212 .`
+  `?article schema:about ?item ; schema:isPartOf <https://ro.wikipedia.org/> ;  schema:name ?page_titleRO .`
+  `?item rdfs:label ?LabelEN filter (lang(?LabelEN) = "en") .`
+  `?item rdfs:label ?LabelUK filter (lang(?LabelUK) = "uk") .`
+`}`
+`LIMIT 300`
