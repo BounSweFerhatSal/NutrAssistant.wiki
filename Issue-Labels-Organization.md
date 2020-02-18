@@ -77,6 +77,17 @@ New Group :
 | new-deploy-demand	|  A new deployment to production demand	|
 | new-test-deploy-demand 	|   A new deployment to test server demand|
  
+***
+Priority Group : 
+
+|Name  	|Desc  	|
+|---	|---	|
+| Priority-High	| Highest priority	|
+| Priority-Middle	| Mid-level priority  	|
+| Priority-Low	| Lowest level priority  	|
+
+PS for priorities: This label group is the only exception about coloring, they have different colors and these labels may be changed after a while.
+
 
 
 
