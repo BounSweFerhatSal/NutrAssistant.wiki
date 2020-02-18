@@ -21,13 +21,13 @@ To make the long story short, git workflow is based on **edit -> stage -> commit
 
 ## Wikidata
 
-Wikidata is a central storage for "structured data" about almost everything in the universe. It consists of "items" which can be anything you can imagine such as famous people, an idea, a historical event, a product, a planet or even an element. Wikidata is provided a web site that belongs to the Wikimedia family, it means Wikipedia, Wikinews, Wikispaces, etc are sister projects. But there is a solid different between those projects, wiki data is the base of all, for example, all of Wikipedia article corresponds to a Wikidata item, but a Wikidata item is more flexible and inclusive hence there are so many items which are out of the scope of Wikipedia articles. 
+Wikidata is a central storage for **"structured data" about almost everything in the universe**. It consists of **"items"** which can be anything you can imagine such as famous people, an idea, a historical event, a product, a planet or even an element. Wikidata is provided a web site that belongs to the Wikimedia family, it means **Wikipedia, Wikinews, Wikispaces, etc are sister projects**. But there is a solid different between those projects, _**wiki data is the base of all**_, for example, all of Wikipedia article corresponds to a Wikidata item, but a Wikidata item is more flexible and inclusive hence there are so many items which are out of the scope of Wikipedia articles. 
 
-Wikidata is multi-lingual but it approaches all languages from the same way by not giving items names, instead, they have generic identifiers. Each identifier has the same pattern: the Q letter Q and following number. For example, the item Bağdad is neither Baghdad or an Arabic word but it is something like **Q1530.**
+**Wikidata is multi-lingual** but it approaches all languages from the same way by not giving items names, instead, they have **generic identifiers**. Each identifier has the same pattern: the _Q letter and following number_. For example, the item Bağdad is neither Baghdad or an Arabic word but it is something like **Q1530.**
 
-Each item has some statements associated with it. Each statement has a Property and a Value. As items do,  properties have generic identifiers, but they begin with the P char instead of Q.Organizing information by this rigidly structured way makes it easy for computers to read the data from Wikidata.  
+Each item has some **"statements"** associated with it. Each statement has a **"Property and a Value"**. As items do,  properties have generic identifiers, but they begin with the **P char instead of Q**.Organizing information by this rigidly structured way **makes it easy for computers to read the data from Wikidata.**  
 
-The data on Wikipedia can be queried by anyone by using SPARQL which is "an RDF query language—that is, a semantic query language for databases—able to retrieve and manipulate data stored in Resource Description Framework format". For example you can use the following query for getting "cats" : 
+The data on Wikipedia can be queried by anyone by using **SPARQL** which is_ "an RDF query language—that is, a semantic query language for databases—able to retrieve and manipulate data stored in Resource Description Framework format"_. For example, you can use the following query for getting "cats" : 
 
 `#Cats`
 `SELECT ?item ?itemLabel `
