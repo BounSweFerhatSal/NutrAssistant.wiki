@@ -21,4 +21,31 @@ To make the long story short, git workflow is based on **edit -> stage -> commit
 
 ## Wikidata
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
+Wikidata is a central storage for "structured data" about almost everything in the universe. It consists of "items" which can be anything you can imagine such as famous people, an idea, a historical event, a product, a planet or even an element. Wikidata is provided a web site that belongs to the Wikimedia family, it means Wikipedia, Wikinews, Wikispaces, etc are sister projects. But there is a solid different between those projects, wiki data is the base of all, for example, all of Wikipedia article corresponds to a Wikidata item, but a Wikidata item is more flexible and inclusive hence there are so many items which are out of the scope of Wikipedia articles. 
+
+Wikidata is multi-lingual but it approaches all languages from the same way by not giving items names, instead, they have generic identifiers. Each identifier has the same pattern: the Q letter Q and following number. For example, the item Bağdad is neither Baghdad or an Arabic word but it is something like **Q1530.**
+
+Each item has some statements associated with it. Each statement has a Property and a Value. As items do,  properties have generic identifiers, but they begin with the P char instead of Q.Organizing information by this rigidly structured way makes it easy for computers to read the data from Wikidata.  
+
+The data on Wikipedia can be queried by anyone by using SPARQL which is "an RDF query language—that is, a semantic query language for databases—able to retrieve and manipulate data stored in Resource Description Framework format". For example you can use the following query for getting "cats" : 
+
+`#Cats`
+`SELECT ?item ?itemLabel `
+`WHERE `
+`{`
+  `?item wdt:P31 wd:Q146.`
+  `SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }`
+`}`
+
+or titles of articles about Ukrainian villages on Romanian Wikipedia : 
+
+`#Show titles of articles about Ukrainian villages on Romanian Wikipedia, plus English and Ukrainian labels in Wikidata items`
+`#added in 2017-05`
+`SELECT DISTINCT ?item ?LabelEN ?LabelUK ?page_titleRO WHERE {`
+  `?item wdt:P31 wd:Q532 .  `
+  `?item wdt:P17 wd:Q212 .`
+  `?article schema:about ?item ; schema:isPartOf <https://ro.wikipedia.org/> ;  schema:name ?page_titleRO .`
+  `?item rdfs:label ?LabelEN filter (lang(?LabelEN) = "en") .`
+  `?item rdfs:label ?LabelUK filter (lang(?LabelUK) = "uk") .`
+`}`
+`LIMIT 300`
