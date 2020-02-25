@@ -56,6 +56,43 @@ Consequently, Nutrassitant is a software that mainly focuses on healthy food, nu
   
 1-12- Users can modify related information on their "Profile page" which are the nutrients they are interested in, the diseases that they have such as diabetes, glucose intolerance, etc. , allergies that they have etc..
 
+**2-Nutrition Data Managament**
+
+2.1- Back-Office users should be able to add nutrition substance definitions including their composition as basic molecules such as fats, carbohydrates, proteins, vitamins, etc. and their corresponding calorie values.
+
+2.2- Back-Office users should be able to define the cooking methods and to match them with nutrients to assign them different calory values. For example the calory value of 100 grams of potato maybe 250 Kcals but when it is cooked by the frying method by palm oil the calory value may be assigned as 500 Kcals. Moreover, they should be able to assign calorie values for the raw state and cooked/or packaged state.
+
+2.3- Back office users should be able to define the benefit of nutrition about how they affect human bodies, such as which body functions are affected in a positive manner, for example, nutrition x is a plus for insulin production of liver, and as reverse which functions are affected negatively, for instance, nutrition y decreases the level of serotonin hormone.
+
+2.4- Back-office users should be able to define new cooking methods.
+
+2.5- .......
+
+**3-Recipes**
+
+3.1- All users (not back-office users) should be able to create new recipes using the nutritions saved on the system. Each recipe must include which nutrient used in which amount and which cooking method is used.
+
+3.2- Users should be able to set the sharing status of recipes as public or private or protected which means it is shared for only some specific users.
+
+3.3- Nutritional value of these recipes should be calculated by the system immediately after recipes are created, using the ingredients calory values and the methods used for cooking.
+
+3.4- .....
+
+**4-User Profiles**
+
+4.1- Users should be able to specify their food preferences. 
+
+4.2- Users should be able to specify what allergies they have.
+
+4.3- Users should be able to specify their dietary restrictions.
+
+4.4- Users should be able to specify their personal attributes such as height, weight, age, gender, metabolic rate, daily activity amount.
+
+4.5- 
+
+  
+  
+
 
 ## Non-Functional Requirements : 
 
