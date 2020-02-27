@@ -137,6 +137,8 @@ Consequently, Nutrassitant is a software that mainly focuses on healthy food, nu
 
 7.3- The system should provide notification to users for **every new follower**. Such user "John Doe" started to follow you.
 
+7.4- The subscription and notification should be handled using ​ **W3C Activity Streams 2.0**.
+
 ## Non-Functional Requirements : 
 
 ### Security : 
