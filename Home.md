@@ -14,7 +14,7 @@ My research about gits itself and wikidata research is [**here**](https://github
 
 I decided to name my term project as **NutrAssitant**.
 
-The **general description about the project** is given by out instructor which is [here](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/Project_Description.pdf)
+The **general description about the project** is given by our instructor which is [here](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/Project_Description.pdf)
 
 After a bit of research, I took some notes about the **domain knowledge** which are [here](https://github.com/BounSweFerhatSal/swe573/wiki/NutrAssitant-Domain-Knowledge)
 
