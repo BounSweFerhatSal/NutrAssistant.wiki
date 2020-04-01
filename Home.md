@@ -1,20 +1,30 @@
-"Hello World !" (**Hi!**)
+# Welcome to the SWE-573 wiki
 
-Welcome to the swe573 wiki!
+## Stay home - Stay safe !
+
+
+Here you'll find all the necessary information about my repository, issue labels, issue templates and usage of them, my researches and etc. I'll be updating this home page frequently (probably weekly) and most of the updates will be adding new content about my study or related code work. 
+ 
+
+I provided a detailed explanation of how I **organized the 'labels'** [**here**](https://github.com/BounSweFerhatSal/swe573/wiki/Issue-Labels-Organization).
+
+My research about gits itself and wikidata research is [**here**](https://github.com/BounSweFerhatSal/swe573/wiki/Research-:-Git-and-Wikidata).
 
 ***
 
-Here you'll find all the necessary information about my repository, issue labels, issue templates and usage of them, my researches and etc. I'll be updating this home page frequently (probably weekly) and most of the updates will be adding new content about my study or related code work. 
+I decided to name my term project as **NutrAssitant**.
 
-My first assignment or in other words my 'first homework' is described below : 
+The **general description about the project** is given by out instructor which is [here](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/Project_Description.pdf)
 
-* To create a github repo ( yepp, this one!)
-* To customize the issues by specializing them, such as the types and tag colors
-* To create some initial issues and assign them to a related person (which is exactly only me!) 
-* To create a research document about 'git as a version management system.' and 'Wikidata' 
+After a bit of research, I took some notes about the **domain knowledge** which are [here](https://github.com/BounSweFerhatSal/swe573/wiki/NutrAssitant-Domain-Knowledge)
 
-So _**I provided a detailed explanation of how I organized the 'labels'**_ [**here**](https://github.com/BounSweFerhatSal/swe573/wiki/Issue-Labels-Organization).
+I spent a lot time and the created a detailed SRS doc which based on [IEEE standards](https://standards.ieee.org/standard/830-1998.html) for the project which is [here](https://github.com/BounSweFerhatSal/swe573/wiki/NutrAssitant---SRS). 
 
-**_My research about gits itself and wikidata research_** is [**here**](https://github.com/BounSweFerhatSal/swe573/wiki/Research-:-Git-and-Wikidata).
 
+
+
+***
+
+Ps: I'm using [this web application](https://word2md.com/) to convert google docs or ms word pages to markdown syntax.
+ 
 
