@@ -18,7 +18,7 @@ The **general description about the project** is given by out instructor which i
 
 After a bit of research, I took some notes about the **domain knowledge** which are [here](https://github.com/BounSweFerhatSal/swe573/wiki/NutrAssitant-Domain-Knowledge)
 
-I spent a lot time and the created a detailed SRS doc which based on [IEEE standards](https://standards.ieee.org/standard/830-1998.html) for the project which is [here](https://github.com/BounSweFerhatSal/swe573/wiki/NutrAssitant---SRS). 
+I spent a lot time and the created a detailed SRS doc based on [IEEE standards](https://standards.ieee.org/standard/830-1998.html) and [IEEE SRS Recommandations](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/ieee-recommended-practice-for-software-requirements-specificatio.pdf) for the project which is [here](https://github.com/BounSweFerhatSal/swe573/wiki/NutrAssitant---SRS). 
 
 
 
