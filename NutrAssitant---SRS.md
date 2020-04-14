@@ -120,7 +120,7 @@ Consequently, Nutrassitant is a software that mainly focuses on healthy food, nu
 
   The system should separate users into two groups: "back-office users" and "application users". In this document "user" words have used a shorthand of "application users". When a requirement is about a back-office, it must specify it clearly.
 
-### 2.2 Product  Functions
+### 2.3 Product  Functions
 
 The product functions of the system include services and utilities both for individual users and food providers.
 
@@ -140,7 +140,7 @@ For food provider users, the NutrAsistant provides the functionality of creating
 
 From the social network perspective the NutrAsistant provides the functionality of following any individual user or food providers online stores, commenting to their menus and recipes and rating them. The system also provides notifications to users about newly created recipes and menus by the user which the user follows, newly created food stores in the same area which provides recipes that the user is interested in.
 
-### 2.3 Assumptions and Dependencies
+### 2.4 Assumptions and Dependencies
 
 1. The users have sufficient knowledge of computers and basic internet browsing.
 2. The users are familiar with the Social Network related terminology like creating profiles, following users ,commenting,rating etc.
@@ -150,7 +150,7 @@ From the social network perspective the NutrAsistant provides the functionality 
 
 
 
-### 2.4 Operating Environment
+### 2.5 Operating Environment
 
 The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Firefox,IE and any modern day browsers.
 
