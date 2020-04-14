@@ -16,11 +16,11 @@ SWE 530 Software Design Process Course
 
 
 
-Version : 1.0
+Version: 1.0
 
-Prepared by : M.Ferhat SAL
+Prepared by: M.Ferhat SAL
 
-Date :   5 March 2020
+Date:   5 March 2020
 
 
 ***
@@ -31,7 +31,7 @@ Date :   5 March 2020
 
 ### 1.1 Purpose
 
-  The purpose of this document is to build the online NutrAsistant Food Related Information Sharing Social Network Web Application software to provide a crowdsourcing online platform which individuals and food providers can contribute by sharing recipes , rating and commenting on them.
+  The purpose of this document is to build the online NutrAsistant Food Related Information Sharing Social Network Web Application software to provide a crowdsourcing online platform in which individuals and food providers can contribute by sharing recipes, ratings and commenting on them.
 
 ### 1.2 Intended Audience
 
@@ -45,37 +45,37 @@ The next version – version 2.0 – will be the result of more detailed require
 
 BOUN : Boğaziçi Univercity
 
-SWE  : Software Engineering Master Program Of BOUN
+SWE: Software Engineering Master Program Of BOUN
 
 SWE 573: Software Development Practice
 
-NutrAsistant  : The name of this project and software to be.
+NutrAsistant: The name of this project and software to be.
 
-DB or db refers to the database of the application.
+DB refers to the database of the application.
 
-OtR : Object to requirement reducing
+OTR: Object to requirement reducing
 
-Web Application :  An application program that is stored on a remote server and delivered over the Internet through a browser interface.
+Web Application:  An application program that is stored on a remote server and delivered over the Internet through a browser interface.
 
-Database , A collection of related data stored in one or more computerized files in a manner that can be accessed by users or computer programs via a database management system.
+Database, A collection of related data stored in one or more computerized files in a manner that can be accessed by users or computer programs via a database management system.
 
 Server – A central computer (server) which provides services such as file storage, printing, and communications in a network computing system
 
 Client –  A computer process that requests a service from another computer and accepts the server&#39;s responses / the individual computers in a network computing system
 
-System - A composite of equipment, skills, and techniques capable of performing or supporting an operational role or both. A complete system includes all equipment, related facilities, material, software, services and personnel required for its operation and support to the degree that it can be considered a self-sufficient item in its intended operational environment.
+System - A composite of equipment, skills, and techniques capable of performing or supporting an operational role or both. A complete system includes all equipment, related facilities, material, software, services, and personnel required for its operation and support to the degree that it can be considered a self-sufficient item in its intended operational environment.
 
 Requirement -A statement of need for some aspect of a system, often elicited directly from a stakeholder or captured from a source document
 
 System Requirement - A condition or capability that must be met or possessed by a system or system component to satisfy a condition or capability needed by a user to solve a problem.
 
-Software requirement – (1) A software capability needed by a user to solve a problem to achieve an objective; (2) A software capability that must be met or possessed by a system or system component to satisfy a contract, standard, specification, or other formally imposed document.
+Software requirement – (1) A software capability needed by a user to solve a problem to achieve an objective; (2) A software capability that must be met or possessed by a system or system component to satisfy a contract, standard, specification, or another formally imposed document.
 
-Functional requirement: A statement of a piece of required functionality or a behavior that a system will exhibit under specific conditions. These include inputs, outputs, calculations, external interfaces, communications, and special management information needs. Functional requirements are also called behavioral requirements because they address what the system does.
+Functional requirement: A statement of a piece of required functionality or behavior that a system will exhibit under specific conditions. These include inputs, outputs, calculations, external interfaces, communications, and special management information needs. Functional requirements are also called behavioral requirements because they address what the system does.
 
 Use cases - A task analysis technique often used in software engineering. For each module of a system, common tasks are written up with the prerequisites for each task, the steps to take for the user and the system, and the changes that will be true after the task is completed. Use cases are especially useful for making sure that common tasks are supported by the system, that they are relatively straightforward, and that the system architecture reflects the task structure.
 
-User class - A group of users for a system who have similar characteristics and requirements for the system.
+User class - A group of users for a system that has similar characteristics and requirements for the system.
 
 User interface – A user interface is what you have to learn to operate a machine. For example, the graphical user interfaces (GUIs) -- windows, icons, and pop-up menus have become standard on personal computers.
 
@@ -101,11 +101,11 @@ IEEE 830-1998 :
 
 ### 2.1 Product Perspective
 
-NutrAssistant is a nutritional assistant, an awareness tool and a &quot;healthy food&quot; based social network which connects food providers, food consumers who are actually every human being especially the ones interested in healthy food.
+NutrAssistant is a nutritional assistant, an awareness tool and a healthy food-based social network that connects food providers, food consumers who are actually every human being especially the ones interested in healthy food.
 
-According to Wikipedia, &quot;food&quot; is any substance consumed to provide nutritional support for an organism. It&#39;s a fact that we basically consume food in order to maintain life and growth. Finding food was one of the biggest challenges for humanity in the hunter-gatherer era before moving to established agriculture. However, instead of finding food, with the gradual development of agriculture and technology, the main problem has now turned into consuming the healthy and the right amount of food. The other undeniable fact about food is it consists of many kinds of basic nutrients such as carbohydrates, fats, proteins, and vitamins which are good for our bodies if we consume them in the right balance, however they can be deadly harmful if we exaggerate the amount of them or quit consuming some of them completely. Therefore we have to learn what is the right amount of different nutrients and how can we balance them.
+According to Wikipedia, food is any substance consumed to provide nutritional support for an organism. It&#39;s a fact that we basically consume food in order to maintain life and growth. Finding food was one of the biggest challenges for humanity in the hunter-gatherer era before moving to established agriculture. However, instead of finding food, with the gradual development of agriculture and technology, the main problem has now turned into consuming the healthy and the right amount of food. The other undeniable fact about food is it consists of many kinds of basic nutrients such as carbohydrates, fats, proteins, and vitamins which are good for our bodies if we consume them in the right balance, however they can be deadly harmful if we exaggerate the amount of them or quit consuming some of them completely. Therefore we have to learn what is the right amount of different nutrients and how can we balance them.
 
-The main idea behind the Nutrassitant is to provide this important and beneficial information to the users in an easy manner. The food we consume is actually a result of a production process, such as cooking at home or in a restaurant or producing packaged food in a factory. This means we are not directly consuming the food as separate nutrient substances instead we are eating the last state of recipes which are a mix of them. Therefore, Nutrasistant must focus on recipes rather than basic nutrients while providing data about food.
+The main idea behind the Nutrassitant is to provide this important and beneficial information to the users in an easy manner. The food we consume is a result of a production process, such as cooking at home or in a restaurant or producing packaged food in a factory. This means we are not directly consuming the food as separate nutrient substances instead we are eating the last state of recipes which are a mix of them. Therefore, Nutrasistant must focus on recipes rather than basic nutrients while providing data about food.
 
 Recipes are actually the ingredients of foods, and the process of cooking or preparing them for eating, but in most cases, the nutrition data of food is not related to the preparing process, it only about the amount of nutrients substances. Recipes can be created by individuals or professional food providers such as restaurants or factories hence if people or providers share the recipes with the community, every individual can access the necessary healthy food information for their own.
 
@@ -132,18 +132,18 @@ For individual users, the NutrAsistant provides an efficient and easy to use way
 - Specifying personal medical data which consist of diseases that they have such as allergies, chronic diseases like diabetes, celiac disease, cancer,  gastritis, and ulcer
 -  Specifying their social status such as being married and having kids, etc.
 
- This information collection aims to meet the appropriate foods and recipes with the user according to their criteria by recommending recipes and food providers to them, which is actually the main purpose of the NutrAssistant Project. On the other hand, NutrAssistant provides an efficient way for the users to contribute to the community by creating and sharing recipes, commenting and rating about the recipes, ingredients or cooking styles.
+ This information collection aims to meet the appropriate foods and recipes with the user according to their criteria by recommending recipes and food providers to them, which is the main purpose of the NutrAssistant Project. On the other hand, NutrAssistant provides an efficient way for the users to contribute to the community by creating and sharing recipes, commenting and rating about the recipes, ingredients or cooking styles.
 
 The system itself provides a crucial functionality to the users which is calculating the approximate calorie values of any food or recipe based on their ingredients and providing the information on how many calories they should daily consume based on their personal data such as height, weight, gender, age.
 
-For food provider users, the NutrAsistant provides the functionality of creating virtual stores where they can publish :  what kind of foods they are providing such as vegetarian, vegan, kids friendly, chinese, italian , kebabs. NutrAsistant also allows them to create daily and monthly menus which provide the exact information of the ingredients so the consumers can investigate the calorie value of a menu or the appropriateness of the ingredients for themselves.
+For food provider users, the NutrAsistant provides the functionality of creating virtual stores where they can publish:  what kind of foods they are providing such as vegetarian, vegan, kids friendly, Chinese, Italian, kebabs. NutrAsistant also allows them to create daily and monthly menus that provide the exact information of the ingredients so the consumers can investigate the calorie value of a menu or the appropriateness of the ingredients for themselves.
 
-From the social network perspective the NutrAsistant provides the functionality of following any individual user or food providers online stores, commenting to their menus and recipes and rating them. The system also provides notifications to users about newly created recipes and menus by the user which the user follows, newly created food stores in the same area which provides recipes that the user is interested in.
+From the social network perspective, the NutrAsistant provides the functionality of following any individual user or food providers' online stores, commenting on their menus and recipes and rating them. The system also provides notifications to users about newly created recipes and menus by the user which the user follows, newly created food stores in the same area which provides recipes that the user is interested in.
 
 ### 2.4 Assumptions and Dependencies
 
 1. The users have sufficient knowledge of computers and basic internet browsing.
-2. The users are familiar with the Social Network related terminology like creating profiles, following users ,commenting,rating etc.
+2. The users are familiar with the Social Network related terminology like creating profiles, following users, commenting, rating, etc.
 3. The users know the English language, as the user interface will be provided in English.
 4. Every user has an active email address.
 5. Related software dependencies ( Application Server, Database,etc.) are installed and accessible on the server.
@@ -152,7 +152,7 @@ From the social network perspective the NutrAsistant provides the functionality 
 
 ### 2.5 Operating Environment
 
-The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Firefox,IE and any modern day browsers.
+The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Firefox, IE and any modern-day browsers.
 
 ## 3. Specific Requirements
 
@@ -207,19 +207,19 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 **4-User Profiles**
 
-4.1- Users should be able to specify their food preferences by using the labels.(look at 2.5)
+4.1- Users should be able to specify their food preferences by using the labels. (look at 2.5)
 
 4.2- Users should be able to specify what allergies they have.
 
 4.3 Users should be able to specify what diseases (diabetes Mellitus, celiac disease, glucose intolerance, Colon cancer, Gastritis, ulcer ) they have.
 
-4.4- Users should be able to specify their dietary restrictions. Restrictions can be ingredients (exg: pea-nut), cooking styles ( exg: fried) and labels (exg: pastry)
+4.4- Users should be able to specify their dietary restrictions. Restrictions can be ingredients (ex: pea-nut), cooking styles ( ex: fried) and labels (ex: pastry)
 
 4.5- Users should be able to specify their personal attributes such as height, weight, age, gender, metabolic rate, daily activity amount.
 
-4.6- Users should be able to specify their social state such as married/ single , have kids , kids count , kid ages.
+4.6- Users should be able to specify their social state such as married/ single, have kids, kids count, kid ages.
 
-4.7- User should be able to specify their locations as geolocation.
+4.7- Users should be able to specify their locations as geolocation.
 
 4.8- Users should be able to upload their profile pictures.
 
@@ -239,21 +239,19 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 5.3- Users should be able to specify multiple food types ( labels ) that their store is providing. (look at Req.No:2.5)
 
-5.4- OtR :Users should be able to specify work hours for their stores.
+5.4- Users should be able to create and publish daily and monthly menus. A Menu consists of a name, one or more labels, one or more recipes but menus can not contain a direct ingredient nutrient substance such as sugar, salt, protein, etc...
 
-5.5- Users should be able to create and publish daily and monthly menus. A Menu consists of a name, one or more labels, one or more recipes but menus can not contain a direct ingredient nutrient substance such as sugar, salt, protein, etc...
+5.5- Store owner users should be able to see how many users they are following their store and they should be able to see the full list of followers.
 
-5.7- Store owner users should be able to see how many users they are following their store and they should be able to see the full list of followers.
+5.6- Users should be able to rate the menus with a scoring range from 1-5.
 
-5.8- Users should be able to rate the menus with a scoring range from 1-5.
-
-5.9- Users should be able to comment on menus.
+5.7- Users should be able to comment on menus.
 
 **6-Recommendations**
 
 6.1- System should be able to recommend foods(recipes) based on their preferences and restrictions, menus or food providers based on their address information.
 
-6.2- Users should be able to see the recommendation from their profile pages and from a separate page which can be opened from a toolbar link.
+6.2- Users should be able to see the recommendation from their profile pages and from a separate page.
 
 **7-Notifications**
 
@@ -261,26 +259,26 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 7.2- System should provide notifications to users about and newly given rates to recipes and menus
 
-7.3- The system should provide notification to users for every new follower. Such user &quot;John Doe&quot; started to follow you.
+7.3- The system should provide notification to users for every new follower. 
 
 7.4- The subscription and notification should be handled using ​ W3C Activity Streams 2.0.
 
 **8- Calorie Tracing &amp; Meals**
 
-8.1 Users should be able to create meals for themselves through adding existing recipes or directly adding ingredients to meals. For example a meal can consist of &quot;Japan Omelette&quot; + 100 grams of Bacons and 2 tomatoes.
+8.1 Users should be able to create meals for themselves by adding existing recipes or directly adding ingredients to meals 
 
-8.2  System should extract all ingredients in the meals. If recipes are included in the meal , the system should  calculate the total amount of all different ingredients in all recipes and directly given ingredients. For example , this meal contains 15 grams of parmesan cheese, 200 grams of cow meat , 100 grams of wheat, 1 apple, 5 grams of salt..)
+8.2 The System should extract all ingredients in the meals. If recipes are included in the meal, the system should calculate the total amount of all different ingredients in all recipes and directly given ingredients, such as this meal contains 15 grams of parmesan cheese, 200 grams of cow meat, 100 grams of wheat, 1 apple, 5 grams of salt..)
 
-8.3 System should extract the nutritions of all ingredients in the meal as micro and macro nutrients and calculate the total amount of them. For example , this meal contains  100 grams of Carbohydrates + 50 grams of proteins + 60 grams of at and 1 mg of follicasid  in total.
+8.3 The System should extract the nutritions of all ingredients in the meal as micro and macronutrients and calculate the total amount of them, such as this meal contains  100 grams of Carbohydrates + 50 grams of proteins + 60 grams of at and 1 mg of folic acid in total.
 
-8.3 System should calculate the total calorie value of a meal based on its ingredients and their cooking styles. ( Look at 3.1)
+8.3 The System should calculate the total calorie value of a meal based on its ingredients and their cooking styles. (Look at 3.1)
 
 ### 3.2 Non-Functional Requirements
 
 **3.2.1 Performance and Scalability Requirements**
 
 - The landing page&#39;s response time shall be 5 seconds or less in any browser over a DSL connection.
-- Application shall have enough storage capacity for 10.000 users.
+- The application shall have enough storage capacity for 10.000 users.
 - Landing page shall have bandwidth capacity for 2000 users
 - When a transaction request is sent, the system shall respond in 10 seconds with a message.
 
@@ -303,7 +301,7 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 **3.2.3 Reliability, Availability, and Maintainability Requirements**
 
 - The system shall be available to users 99 percent of the time every day.
-- Backups shall be defined to 1 day interval.
+- Backups shall be defined to the 1-day intervals.
 
 **3.2.4 Accessibility**
 
@@ -312,8 +310,8 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 - Forms shall have labels for fields.
 - Nested tables shall not be used.
 - Applications shall not have heavy content.
-- Application shall have consistent navigation mechanisms.
-- Application shall have max. 3 different text  fonts.
+- The application shall have consistent navigation mechanisms.
+- The application shall have max. 3 different text fonts.
 - Texts shall have adequate line length and height.
 - White spaces shall be used.
 - A search option shall be provided.
@@ -343,43 +341,43 @@ Blank for now……
 
 **3.4.1 Personal Data Privacy**
 
-GDPR is a regulation that requires businesses to protect the personal data and privacy of EU citizens for transactions that occur within EU member states. Since NutAssistant is aiming to sell books all over the the European Union the regulations should be implemented. Therefore any personal contact data such as email address and location ( physical address ) and  any personal medication data such as diseases and allergies must be private to all users.
+GDPR is a regulation that requires businesses to protect the personal data and privacy of EU citizens for transactions that occur within EU member states. Since NutAssistant is aiming to sell books all over the European Union the regulations should be implemented. Therefore any personal contact data such as email address and location ( physical address ) and any personal medication data such as diseases and allergies must be private to all users.
 
 ### 3.5 Hardware Requirements
 
-**3.5.1 : Data Storage  :**
+**3.5.1: Data Storage:**
 
-3.5.1.1 : Online Storage - The system needs to be able to store hundreds of megabytes of data on demand. The potential for needing Gigabytes of data storage capacity is also in the realm of possibilities. Further requirements gathering is needed to get real-world estimates of such data storage needs.
+3.5.1.1: Online Storage - The system needs to be able to store hundreds of megabytes of data on demand. The potential for needing Gigabytes of data storage capacity is also in the realm of possibilities. Further requirements gathering is needed to get real-world estimates of such data storage needs.
 
-3.5.1.2 : Near-line Storage – All User and Application data as well as software installation and configuration files must be fully backed up weekly. Further, secure, offsite storage will be performed on a weekly basis.
+3.5.1.2: Near-line Storage – All User and Application data, as well as software installation and configuration files, must be fully backed up weekly. Further, secure, offsite storage will be performed on a weekly basis.
 
-**3.5.2 :  Networking**
+**3.5.2:  Networking**
 
-3.5.2.1 : Load Balancing - Application Servers and Database servers must be load balanced at the application level to ensure maximum stability and availability. Specific scenarios, such as fail-over versus session-managed load balancing need to be addressed in the functional requirements specification.
+3.5.2.1: Load Balancing - Application Servers and Database servers must be load balanced at the application level to ensure maximum stability and availability. Specific scenarios, such as fail-over versus session-managed load balancing need to be addressed in the functional requirements specification.
 
-3.5.2.2 : The system will use, where appropriate, the standard hardware and data communications resources provided by the  NutrAssistant  center. This includes, but is not limited to, the general Ethernet networkT1 connection at the server/hosting site, network servers, and network management tools.
+3.5.2.2: The system will use, where appropriate, the standard hardware and data communications resources provided by the  NutrAssistant center. This includes, but is not limited to, the general Ethernet networkT1 connection at the server/hosting site, network servers, and network management tools.
 
 ### 3.6 Software Requirements
 
-**3.6.1 Backup Software :** Data and application backups will be managed through fully supported backup software solutions.
+**3.6.1 Backup Software:** Data and application backups will be managed through fully supported backup software solutions.
 
-**3.6.2 :  HTTP and Application Server Applications –** As the Web will be the primary delivery protocol for the application, HTTP and related Application server applications will be required to support system functionality.
+**3.6.2:  HTTP and Application Server Applications –** As the Web will be the primary delivery protocol for the application, HTTP and related Application server applications will be required to support system functionality.
 
-**3.6.3 :  Web Browsers:** In support of External Interface requirements, commonly supported web browsers will be used to implement a thin-client architecture.
+**3.6.3:  Web Browsers:** In support of External Interface requirements, commonly supported web browsers will be used to implement a thin-client architecture.
 
-**3.6.4 :  Email Services:** for alerts email server applications will be required to support system functionality.
+**3.6.4:  Email Services:** for alerts email server applications will be required to support system functionality.
 
-**3.6.5 : Relational Database Management System :** As the primary data storage mechanism for the corporate standard relational database management system, a RDBMS such as Postgre SQL Server will be required to support system functionality.
+**3.6.5: Relational Database Management System:** As the primary data storage mechanism for the corporate standard relational database management system, an RDBMS such as Postgre SQL Server will be required to support system functionality.
 
 ## 4. External Interface Requirements
 
 ### 4.1 User Interfaces
 
-The user interface will be simple and consistent, using terminology commonly understood by the intended users of the system. The system will have a simple interface, consistent with industry standard interfaces, to eliminate the need for user training of infrequent users. The NutrAssistant  team will evaluate the user interface of similar systems and apply appropriately.  User testing will be used to ensure the user interface is clear (simple, commonly understood vocabulary, intuitive to use without training), complete (users can perform all functions from the interface), and consistent(buttons and wording are the same throughout the system).
+The user interface will be simple and consistent, using terminology commonly understood by the intended users of the system. The system will have a simple interface, consistent with industry-standard interfaces, to eliminate the need for user training of infrequent users. The NutrAssistant team will evaluate the user interface of similar systems and apply them appropriately.  User testing will be used to ensure the user interface is clear (simple, commonly understood vocabulary, intuitive to use without training), complete (users can perform all functions from the interface), and consistent(buttons and wording are the same throughout the system).
 
 ### 4.2 Hardware Interfaces
 
-No extra hardware interfaces are needed. The system will use the standard hardware and data communications resources provided by the  NutrAssistant data center. This includes, but is not limited to, the general Ethernet network/T1 connection at the server/hosting site, network servers, and network management tools. This system will include a warning message when a low transmission speed is detected, and a non-graphical interface option will be available.
+No extra hardware interfaces are needed. The system will use the standard hardware and data communications resources provided by the  NutrAssistant data center. This includes, but is not limited to, the general Ethernet network/T1 connection at the server/hosting site, network servers, and network management tools. This system will include a warning message when low transmission speed is detected, and a non-graphical interface option will be available.
 
 ### 4.3 Software Interfaces
 
@@ -387,6 +385,4 @@ The system will use the standard software resources available on the Internet an
 
 ### 4.4 Communication Interfaces
 
-The system will use the communications resources provided by the  NutrAssistant  data center. This includes, but is not limited to  HTTP protocol for communication with the web browser and the web server and TCP/IP network protocol with HTTP protocol.
-
-
+The system will use the communications resources provided by the  NutrAssistant data center. This includes, but is not limited to  HTTP protocol for communication with the web browser and the web server and TCP/IP network protocol with HTTP protocol.
