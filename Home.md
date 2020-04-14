@@ -20,7 +20,7 @@ After a bit of research, I took some notes about the **domain knowledge** which 
 
 I spent a lot of time and created a **detailed SRS document** based on [IEEE standards](https://standards.ieee.org/standard/830-1998.html) and [IEEE SRS Recommandations](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/ieee-recommended-practice-for-software-requirements-specificatio.pdf) for the project which is [here](https://github.com/BounSweFerhatSal/swe573/wiki/NutrAssitant---SRS). 
 
-I created the **design via UML ** using LucidChart and all UML diagrams can be found in [this shared link.](https://www.lucidchart.com/invitations/accept/5577c22a-34de-4024-bf77-0b5665b0f75f) All diagrams are located in this online document but I also added every diagram as separate independent png files and they are: [ Use Case Diagrams](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/Use%20case%20diagram.png), Class Diagrams, Sequence Diagrams.
+I created the **design via UML** using LucidChart and all UML diagrams can be found in [this shared link.](https://www.lucidchart.com/invitations/accept/5577c22a-34de-4024-bf77-0b5665b0f75f) All diagrams are located in this online document but I also added every diagram as separate independent png files and they are: [ Use Case Diagrams](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/Use%20case%20diagram.png), Class Diagrams, Sequence Diagrams.
 
 
 ***
