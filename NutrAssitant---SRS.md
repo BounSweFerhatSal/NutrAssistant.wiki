@@ -223,11 +223,13 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 4.8- Users should be able to upload their profile pictures.
 
-4.9- Users should be able to follow /unfollow other user-profiles and Food Provider Stores
+4.9- Users should be able to follow /unfollow other user-profiles.
 
-4.10- Users should be able to see how many users they are following and how many users are following them. Users should be able to see the full list of followers/ following.
+4.10-Users should be able to follow /unfollow  and Food Provider Stores
 
-4.11- User profile pages can be accessed by searching the user with the name publicly. But the public user profile pages should not contain any personal info such as allergies, diseases, addresses. Public profile pages should show food preferences, followers list, and the recipes the user has created (see 3.2).
+4.11- Users should be able to see how many users they are following and how many users are following them. Users should be able to see the full list of followers/ following.
+
+4.12- User profile pages can be accessed by searching the user with the name publicly. But the public user profile pages should not contain any personal info such as allergies, diseases, addresses. Public profile pages should show food preferences, followers list, and the recipes the user has created (see 3.2).
 
 **5-Food Providers**
 
