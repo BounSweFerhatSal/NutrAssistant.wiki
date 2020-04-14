@@ -161,7 +161,7 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 **1-User Management:**
 
 
-1.1- The system should allow users to register themselves on the system with mandatory information below :
+1.1- The system should allow users to register with mandatory information below :
 
 - User Name: can be any string up to a maximum of 50 chars.
 - e-Mail address: must be in the valid email address format, ex: abcdef@mlprovider.com ...
