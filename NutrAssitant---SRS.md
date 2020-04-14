@@ -193,7 +193,7 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 **3-Recipes**
 
-3.1- All users (not back-office users) should be able to create new recipes using the nutritions saved on the system. Each recipe must include which nutrient used in which amount and which cooking method is used. Recipes must have a name and a description and _can contain an image_ and should contain one or more labels( look at 2.5)
+3.1- All users (not back-office users) should be able to create new recipes using the nutritions saved on the system. Each recipe must include which nutrient used in which amount. Recipes must have a name and a description and _can contain an image_ and should contain one or more labels( look at 2.5)
 
 3.2- The system should calculate the approximate nutritional value of these recipes immediately after recipes are created, using the ingredient's calorie values and the methods used for cooking.
 
