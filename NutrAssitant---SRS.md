@@ -213,7 +213,7 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 4.3 Users should be able to specify what diseases (diabetes Mellitus, celiac disease, glucose intolerance, Colon cancer, Gastritis, ulcer ) they have.
 
-4.4- Users should be able to specify their dietary restrictions. Restrictions can be ingredients (ex: pea-nut), cooking styles ( ex: fried) and labels (ex: pastry)
+4.4- Users should be able to specify their dietary restrictions. Restrictions can be ingredients (ex: pea-nut) and labels (ex: pastry)
 
 4.5- Users should be able to specify their personal attributes such as height, weight, age, gender, metabolic rate, daily activity amount.
 
@@ -271,7 +271,7 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 8.3 The System should extract the nutritions of all ingredients in the meal as micro and macronutrients and calculate the total amount of them, such as this meal contains  100 grams of Carbohydrates + 50 grams of proteins + 60 grams of at and 1 mg of folic acid in total.
 
-8.3 The System should calculate the total calorie value of a meal based on its ingredients and their cooking styles. (Look at 3.1)
+8.3 The System should calculate the total calorie value of a meal based on its ingredients. (Look at 3.1)
 
 ### 3.2 Non-Functional Requirements
 
