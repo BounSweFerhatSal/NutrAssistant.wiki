@@ -195,7 +195,7 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 3.1- All users (not back-office users) should be able to create new recipes using the nutritions saved on the system. Each recipe must include which nutrient used in which amount. Recipes must have a name and a description and _can contain an image_ and should contain one or more labels( look at 2.5)
 
-3.2- The system should calculate the approximate nutritional value of these recipes immediately after recipes are created, using the ingredient's calorie values and the methods used for cooking.
+3.2- The system should calculate the approximate nutritional value of these recipes immediately after recipes are created, using the ingredient's calorie values (which can be found at http://ndb.nal.usda.gov/ndb/search/list) cooking.
 
 3.4- Recipes should be able to be accessed by a search, and every recipe should be shown by a name and a description and if it has an image. All details should be shown in a detailed page.
 
