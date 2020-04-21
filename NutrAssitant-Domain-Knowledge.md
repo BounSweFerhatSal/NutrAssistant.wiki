@@ -34,6 +34,8 @@ Micronutrients are those nutrients that the body needs in smaller amounts. These
   - Zinc
 - Water
 
+***
+
 ### Proteins
 
 Role in the Body
