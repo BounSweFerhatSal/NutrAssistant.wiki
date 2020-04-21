@@ -181,11 +181,11 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 **2-Nutrition Data Management**
 
-2.1- Back-Office users should be able to add nutrition substance definitions ( such as potato, white bread, salmon fish, etc..) including their composition as basic molecules such as fats, carbohydrates, proteins, vitamins, etc. 
+2.1- Back-Office users should be able to add Ingredient definitions ( such as potato, white bread, salmon fish, etc..) including their composition as Nutrients such as fats, carbohydrates, proteins, vitamins, etc. 
 
-2.2- Back-Office users should be able to set the calorie values of nutrition substances.
+2.2- Back-Office users should be able to add Nutrients.
 
-2.3- Back office users should be able to define the benefit of nutrition about how they affect human bodies, such as which body functions are affected in a positive manner such as  "nutrition x is a plus for insulin production of the liver", and as reverse which functions are affected negatively such as "nutrition y decreases the level of serotonin hormone".
+2.3- Back office users should be able to define the benefit of Nutrients about how they affect human bodies, such as which body functions are affected in a positive manner such as  "nutrition x is a plus for insulin production of the liver", and as reverse which functions are affected negatively such as "nutrition y decreases the level of serotonin hormone".
 
 2.5- Back-office users should be able to define new generic food types ( labels ) for stores such as meat, fish, Chinese, vegan, kebab, sushi, etc.
 
