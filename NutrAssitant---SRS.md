@@ -243,9 +243,6 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 5.5- Store owner users should be able to see how many users they are following their store and they should be able to see the full list of followers.
 
-5.6- Users should be able to rate the menus with a scoring range from 1-5.
-
-5.7- Users should be able to comment on menus.
 
 **6-Recommendations**
 
