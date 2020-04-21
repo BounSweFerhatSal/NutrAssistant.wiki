@@ -217,7 +217,7 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 4.5- Users should be able to specify their personal attributes such as height, weight, age, gender, metabolic rate, daily activity amount.
 
-4.6- Users should be able to specify their social state such as married/ single, have kids, kids count, kid ages.
+4.6- Users should be able to specify their social state such as married/ single, have kids.
 
 4.7- Users should be able to specify their locations as geolocation.
 
