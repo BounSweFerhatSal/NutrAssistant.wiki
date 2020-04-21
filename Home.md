@@ -12,7 +12,7 @@ My research about gits itself and wiki data research is [**here**](https://githu
 
 ***
 
-I decided to name my term project as **NutrAssitant**.
+I decided to name my term project as **NutrAssistant**.
 
 The **general description about the project** is given by our instructor which is [here](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/Project_Description.pdf)
 
