@@ -235,7 +235,7 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 5.1- Every food provider must be registered as an individual user first. ( as the owner or the manager )
 
-5.2- Users should be able to create and manage one or more food provider stores. To create a Store with a Name, a Phone Number, address (Country, State, City, Town), a description text and at least one main area of food such as meat, fish, vegan, etc must be given.
+5.2- Users should be able to create and manage one or more food provider stores. To create a Store with a Name, a Phone Number, Ge-Location, a description text and at least one main area of food such as meat, fish, vegan, etc must be given.
 
 5.3- Users should be able to specify multiple food types ( labels ) that their store is providing. (look at Req.No:2.5)
 
