@@ -262,13 +262,15 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 
 **8- Calorie Tracing &amp; Meals**
 
-8.1 Users should be able to create meals for themselves by adding existing recipes or directly adding ingredients to meals 
+8.1 Users should be able to specify meals as records of what they consumed. Meals can be specified by adding ingredients or existing recipes, with the consumed quantities of them. 
 
-8.2 The System should extract all ingredients in the meals. If recipes are included in the meal, the system should calculate the total amount of all different ingredients in all recipes and directly given ingredients, such as this meal contains 15 grams of parmesan cheese, 200 grams of cow meat, 100 grams of wheat, 1 apple, 5 grams of salt..)
+8.2 The system shall calculate the nutrition profile of a meal by aggregating the nutritional profile of each item within the meal and the consumed quantities.
 
-8.3 The System should extract the nutritions of all ingredients in the meal as micro and macronutrients and calculate the total amount of them, such as this meal contains  100 grams of Carbohydrates + 50 grams of proteins + 60 grams of at and 1 mg of folic acid in total.
+8.3 The system shall compute the nutritional profile of meals saved by users, as micro and macronutrient (like 100 grams of Carbohydrates + 50 grams of proteins + 60 grams of at and 1 mg of folic acid).
 
 8.3 The System should calculate the total calorie value of a meal based on its ingredients. (Look at 3.1)
+
+8.4 The system shall compute the nutritional profile of a user given a specific day by summarizing the nutritional profile of all the meals reported on that day.
 
 ### 3.2 Non-Functional Requirements
 
@@ -277,7 +279,7 @@ The NutrAssistant shall operate in all famous Web browsers such as  Chrome, Fire
 - The landing page&#39;s response time shall be 5 seconds or less in any browser over a DSL connection.
 - The application shall have enough storage capacity for 10.000 users.
 - Landing page shall have bandwidth capacity for 2000 users
-- When a transaction request is sent, the system shall respond in 10 seconds with a message.
+- When a transaction request is sent, the system shall respond to users within 3 seconds.
 
 
 
