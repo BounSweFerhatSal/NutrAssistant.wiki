@@ -15,5 +15,9 @@ USDA :
 * https://fdc.nal.usda.gov/fdc_api.html#/FDC/getFoodsSearch
 * https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_csv_2020-03-31.zip
 
+django:
+
+https://docs.djangoproject.com/en/3.0/ref/contrib/gis/tutorial/
+
 
 
