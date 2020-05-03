@@ -2,9 +2,9 @@
 
 Assumptions : 
 
-OS: Linux 
-IDE: PyCharm 
-DB : PostgreSQL
+* OS: Linux 
+* IDE: PyCharm 
+* DB : PostgreSQL
 
 1. Create the Django project (SocialChefPrj) with Pycharm ( it creates virtual env automatic )
 2. Create the web app in the project :
@@ -14,12 +14,11 @@ DB : PostgreSQL
 3. Add App to Installed apps setting :
     in the settings.py file :
 
-    INSTALLED_APPS = [`
-        `'scwebapp.apps.ScwebappConfig', // add this line 
+     `INSTALLED_APPS = ['scwebapp.apps.ScwebappConfig', // add this line `
 
 4. Configure the main URL path of the web app :
     put below codes the SocialChefPrj/urls.py file :
-
+ 
         from django.contrib import admin
         from django.urls import path, include // add the include
 
@@ -29,25 +28,27 @@ DB : PostgreSQL
             # alternative :
             # path('socialwebapp/',include('scwebapp.urls')) // add this line to route to the 'socialwebapp' path
         ]
- 
 
-5. Add a urls.py file to app folder and add codes below :
 
-    from django.urls import path
-    from . import views
+5. Add a urls.py file to app folder and add codes below:
 
-    urlpatterns = [
+    `from django.urls import path
+     from . import views
+
+     urlpatterns = [
         path('', views.home, name='scwebapp-home'),
         # path('about/', views.about, name='scwebapp-about'), //use this to add another route
-    ]
- 
+     ]` 
+   
 
 6. Place static files and folders ( css,js,images etc)
 
-    6.1 - create "static" folder under the app folder :
-    6.2 -  in that "static" folder create a folder using the same name of the app :
+    6.1. create "static" folder under the app folder :
+
+    6.2. in that "static" folder create a folder using the same name of the app : 
              result will be :  scwebapp/static/scwebapp
-    6.3 - create a css,js,images.. folders under this folder :
+
+    6.3. create a css,js,images.. folders under this folder :
              result will be :
                 scwebapp/static/scwebapp/css
                 scwebapp/static/scwebapp/js
@@ -57,13 +58,13 @@ DB : PostgreSQL
 
 7. Create a base template file :
 
-    7.1  Create the "templates" folder in the app folder ( not in the project there is already one there !)
-    7.2  in that "templates" folder create a folder using the same name of the app :
+    7.1.  Create the "templates" folder in the app folder ( not in the project there is already one there !)
+    7.2.  in that "templates" folder create a folder using the same name of the app :
             result will be : scwebapp/templates/scwebapp
 
-    7.3  Create a base.html file  :
+    7.3.  Create a base.html file  :
 
-        {% load static %} // this is so important to use css,js vb folders
+        `{% load static %} // this is so important to use css,js vb folders
         <!DOCTYPE html>
         <html lang="en">
         <head>
@@ -74,7 +75,7 @@ DB : PostgreSQL
         <body>
          {% block content %}{% endblock %} // here is the content area which other pages will use
         </body>
-        </html>
+        </html>`
 
          note : if you will use an html theme this were you will organize the general layout
                 add scripts & css links meta tags etc.
@@ -85,7 +86,7 @@ DB : PostgreSQL
         In the "templates" create the contentxxxx.html ( e.g : dashboard.html)
         add codes below :
 
-            {% extends 'scwebapp/base.html' %}
+           `{% extends 'scwebapp/base.html' %}
             {% load static %} // this is so important to use css,js vb folders
             {% block content %}
                 ...
@@ -93,17 +94,14 @@ DB : PostgreSQL
                 ...
                 .. html codes here
                 ...
-             {% endblock content %}
+             {% endblock content %}`
 
 9. Create a home view in the views.py :
 
-    from django.shortcuts import render
-
-    def home(request):
-        # return HttpResponse('<h1>Blog Home Page</h1>')
-        # context = {'posts': posts} // the data ( get it from db / models )
-        # return render(request, 'scwebapp/home.html', context)
-        return render(request, 'scwebapp/home.html', {'title' : 'Title of the blog'})
+    `from django.shortcuts import render
+     
+     def home(request):
+         return render(request, 'scwebapp/home.html', {'title' : 'Title of the blog'})` 
 
 
 10. Use links as below:
