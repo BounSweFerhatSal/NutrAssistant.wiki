@@ -23,6 +23,7 @@ Add below code just before the block content :
 This implementation will show if there is a message passed from server to the inherited page  
 
 In the create func of the controller  : 
+
         from django.contrib import messages
 
          .....
