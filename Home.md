@@ -25,6 +25,6 @@ I created the **design via UML** using LucidChart. I added every diagram as sepa
 
 ***
 
-
+I created the Gantt Diagram of the project using [On-Line Team Gantt Application](https://www.teamgantt.com/) and I added to my repo as a document in pdf format, it is accessible from here : [Project Gantt Diagram](https://github.com/BounSweFerhatSal/NutrAssistant/blob/master/docs/prjdocs/Gantt/NutrAssistant_Project.pdf)
  
 
