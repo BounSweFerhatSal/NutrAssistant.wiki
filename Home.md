@@ -20,7 +20,7 @@ After a bit of research, I took some notes about the **domain knowledge** which 
 
 I spent a lot of time and created a **detailed SRS document** based on [IEEE standards](https://standards.ieee.org/standard/830-1998.html) and [IEEE SRS Recommandations](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/ieee-recommended-practice-for-software-requirements-specificatio.pdf) for the project which is [here](https://github.com/BounSweFerhatSal/swe573/wiki/NutrAssitant---SRS). 
 
-I created the **design via UML** using LucidChart. I added every diagram as separate independent png files and they are: [ Use Case Diagrams](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/Use%20case%20diagram.png), [Class Diagram](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/NutrAssitant%20Class%20Diagram.png) , [Sequence Diagrams](https://github.com/BounSweFerhatSal/NutrAssistant/blob/master/docs/prjdocs/NutrAssistant%20UML%20sequence%20diagrams.png)
+I created the **design via UML** using [Lucid Chart](https://www.lucidchart.com/pages/). I added every diagram as separate independent png files and they are: [ Use Case Diagrams](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/Use%20case%20diagram.png), [Class Diagram](https://github.com/BounSweFerhatSal/swe573/blob/master/docs/prjdocs/NutrAssitant%20Class%20Diagram.png) , [Sequence Diagrams](https://github.com/BounSweFerhatSal/NutrAssistant/blob/master/docs/prjdocs/NutrAssistant%20UML%20sequence%20diagrams.png)
 
 
 ***
